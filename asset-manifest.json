@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/quiz/static/css/main.6b07adb1.css",
+    "main.js": "/quiz/static/js/main.de803702.js",
+    "index.html": "/quiz/index.html",
+    "main.6b07adb1.css.map": "/quiz/static/css/main.6b07adb1.css.map",
+    "main.de803702.js.map": "/quiz/static/js/main.de803702.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6b07adb1.css",
+    "static/js/main.de803702.js"
+  ]
+}
